@@ -1,0 +1,128 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+
+  <title>Brook Cozy Player</title>
+
+  <!-- PIXEL FONT -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link href="https://fonts.googleapis.com/css2?family=Pixelify+Sans:wght@400;500;700&display=swap" rel="stylesheet">
+
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <!-- FLOATING DECOR -->
+
+  <div class="star s1"></div>
+  <div class="star s2"></div>
+  <div class="star s3"></div>
+  <div class="star s4"></div>
+
+  <img src="images/music-note.png" class="note n1">
+  <img src="images/music-note.png" class="note n2">
+  <img src="images/music-note.png" class="note n3">
+
+  <!-- PLAYER -->
+
+  <div class="player">
+
+    <!-- TOP -->
+
+    <div class="top-bar">
+      <div class="label">
+        YOHOHOHO ♪
+      </div>
+
+      <div class="mini-skull">
+        ☠
+      </div>
+    </div>
+
+    <!-- BROOK -->
+
+   <div class="cover-area">
+
+  <!-- COVER IMAGE -->
+
+  <img src="images/brook-cover.png" class="cover-img">
+
+  <!-- VINYL -->
+
+  <div class="vinyl">
+     <span class="sparkle"></span>
+    <span class="sparkle"></span>
+    <span class="sparkle"></span>
+    <span class="sparkle"></span>
+    <span class="sparkle"></span>
+  </div>
+
+</div>
+    <!-- SONG -->
+
+    <div class="song-info" id="title">
+
+      <h1>Bink's Sake</h1>
+
+      <p>Soul King Brook</p>
+
+    </div>
+
+    <!-- PROGRESS -->
+
+    <div class="progress-wrapper">
+
+      <div class="time" >
+        <span id="curr-length">1:21</span>
+        <span id="song-length">3:45 </span>
+      </div>
+
+      <div class="progress-bar">
+        <div class="progress"></div>
+      </div>
+
+    </div>
+
+    <!-- CONTROLS -->
+     <audio id="audio"></audio>
+
+    <div class="controls">
+
+      <button class="btn" id="prev">
+        ⏮
+      </button>
+
+      <button class="play-btn " id="play">
+        ▶
+      </button>
+      <button class="pause-btn hidden" id="pause">
+        ⏸
+      </button>
+
+
+      <button class="btn" id="next">
+        ⏭
+      </button>
+
+    </div>
+
+    <!-- BOTTOM -->
+
+    <div class="bottom">
+
+      <div class="menu">
+        Thousand Sunny
+      </div>
+
+      <div class="hearts">
+        ♥ ♥ ♥
+      </div>
+
+    </div>
+
+  </div>
+  <script src="script.js"></script>
+</body>
+</html>
